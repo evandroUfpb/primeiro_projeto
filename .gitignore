@@ -1,0 +1,9 @@
+# Caches do Python
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Segredos
+.env
+
+# os resumos em output/focus/ são versionados de propósito — não ignorar
